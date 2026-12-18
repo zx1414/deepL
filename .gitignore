@@ -1,0 +1,14 @@
+.venv/
+runtime/
+dist/
+build/
+.cache/
+.env
+*.zip
+.browser/
+我的练习/
+__pycache__/
+*.py[cod]
+*.tmp
+.venv-*/
+*.log

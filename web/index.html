@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191c32">
+<link rel="icon" href="mark.svg">
+<title>deepL · 深度学习实验室</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="lessons.js"></script>
+<script defer src="reading.js"></script>
+<script defer src="graphics.js"></script>
+<script defer src="experiments.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#workspace">进入当前练习</a>
+<div id="shell">
+  <aside class="sidebar" id="sidebar" aria-label="学习路线">
+    <div class="brand"><img src="mark.svg" alt=""><b>deepL</b><small>学习实验室</small>
+      <button class="iconbtn close-side" data-action="toggle" aria-label="收起目录" data-icon="close"></button>
+    </div>
+    <div id="progress"></div>
+    <nav id="course" aria-label="课程目录"></nav>
+    <div class="shelf">
+      <button data-action="warmup"><span data-icon="code"></span>Python 热身<span class="ml" data-icon="arrowUpRight"></span></button>
+      <button data-action="review"><span data-icon="history"></span>复习本<span id="review-count" class="ml"></span></button>
+    </div>
+  </aside>
+  <button id="scrim" aria-label="关闭目录" data-action="toggle"></button>
+  <div class="desk">
+    <header id="top">
+      <button class="iconbtn" data-action="toggle" title="切换课程目录" aria-label="切换课程目录" data-icon="panel"></button>
+      <div class="crumbs" id="crumbs"></div>
+      <div class="tools">
+        <span id="saved" role="status"></span>
+        <button data-action="notebook" title="本课笔记"><span data-icon="note"></span><span>笔记</span></button>
+        <button data-action="help" aria-label="使用帮助" title="使用帮助" class="iconbtn" data-icon="help"></button>
+      </div>
+    </header>
+    <main id="workspace" tabindex="-1">
+      <div id="hero"></div>
+      <nav id="steps" aria-label="本课步骤"></nav>
+      <div id="lesson"><div class="load">正在打开你的练习…</div></div>
+    </main>
+  </div>
+</div>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<div id="notice" aria-live="polite"></div>
+</body>
+</html>
